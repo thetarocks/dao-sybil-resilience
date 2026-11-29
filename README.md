@@ -26,3 +26,17 @@ This is an analytical follow-on to the [Arbitrum governance preprint on SSRN](ht
 Try the [interactive preview](https://yourcatalyst.in/#research), read the [technical companion](https://yourcatalyst.in/artifacts/sybil-technical-note.pdf), or inspect the [versioned boundary evidence](https://yourcatalyst.in/evidence/sybil-boundaries.json).
 
 The [collection pipeline](https://github.com/thetarocks/arbitrum-quadratic-voting-simulation) is separate. The [main portfolio](https://github.com/thetarocks/catalyst-lab) holds the browser implementation, test suite and project-hosted technical notes. No delegate endorsement or observed exploitation is claimed.
+
+
+## Empirical correction (November 29, 2026)
+
+The ACryptoS LTIPP result was recalculated using the actual
+square-root-weighted runner-up, Against, rather than Abstain.
+
+The corrected runner-up-specific reversal threshold is 7,
+rather than 25.
+
+The verification recovered 65,792 of 65,803 voting records,
+with approximately 0.1101 units of voting power unrecovered.
+The reported threshold is robust to this missing weight
+under the stated model assumptions.
