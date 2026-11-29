@@ -15,7 +15,7 @@ This writes `empirical_reversal_thresholds_k_boundary_phase_space.png` using fou
 
 How much extra square-root voting weight can one fixed token budget obtain by splitting equally across identities? With unsplit weight W and k wallets, total weight is sqrt(k) W. Against an opposing lead G that already includes the attacker's original losing-side vote, strict reversal requires `(sqrt(k) - 1) W > G`. The minimum integer split is `floor((1 + G/W)^2) + 1`.
 
-The published summary pairs imply strict thresholds of **4, 25, 230 and 894 wallets**. Equality is a tie, not a strict reversal. The [boundary checks](https://github.com/thetarocks/catalyst-lab/blob/main/tests/test_benchmark_evidence.py) verify both the stated integer and the integer immediately below it.
+The published summary pairs imply strict thresholds of **4, 7, 230 and 894 wallets**. Equality is a tie, not a strict reversal. The [boundary checks](https://github.com/thetarocks/catalyst-lab/blob/main/tests/test_benchmark_evidence.py) verify both the stated integer and the integer immediately below it.
 
 ## Data, scope and architecture
 
