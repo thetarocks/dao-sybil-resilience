@@ -15,7 +15,11 @@ This writes `empirical_reversal_thresholds_k_boundary_phase_space.png` using fou
 
 How much extra square-root voting weight can one fixed token budget obtain by splitting equally across identities? With unsplit weight W and k wallets, total weight is sqrt(k) W. Against an opposing lead G that already includes the attacker's original losing-side vote, strict reversal requires `(sqrt(k) - 1) W > G`. The minimum integer split is `floor((1 + G/W)^2) + 1`.
 
-The published summary pairs imply strict thresholds of **4, 7, 230 and 894 wallets**. Equality is a tie, not a strict reversal. The [boundary checks](https://github.com/thetarocks/catalyst-lab/blob/main/tests/test_benchmark_evidence.py) verify both the stated integer and the integer immediately below it.
+The December 10, 2026 ballot recovery gives strict reversal thresholds of **4, 7, 230 and 895 total identities** for Grants Milestone 1 (provisional), ACryptoS LTIPP, Arbitrum Coalition and Security Enhancement Fund, respectively. Equality is a tie. The count includes the original identity.
+
+For Security Enhancement Fund, 50,737 recovered records give W = 3834.5311726363047 and G = 110845.93915836203. Substituting these values into the formula above gives **895** for both the runner-up and the minimum across losing choices.
+
+The plotting script and figure in the November release use earlier inputs. See [the December recalculation](https://github.com/thetarocks/dao-sybil-resilience/pull/1) for updated data, code and checks. The corrected figures above supersede the November results.
 
 ## Data, scope and architecture
 
